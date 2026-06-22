@@ -1,6 +1,6 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import select, or_
+from sqlalchemy import select, and_, or_
 from sqlalchemy.orm import selectinload
 from typing import List, Optional
 import os
@@ -225,4 +225,3 @@ async def delete_fragment(
     
     return {"message": "Fragment deleted successfully"}
 
-from sqlalchemy import and_

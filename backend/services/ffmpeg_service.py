@@ -4,6 +4,7 @@ import json
 import asyncio
 from pathlib import Path
 from typing import Optional, Tuple
+from fractions import Fraction
 from config import settings
 
 class FFmpegService:
@@ -47,7 +48,7 @@ class FFmpegService:
             'duration': duration,
             'width': video_stream['width'] if video_stream else None,
             'height': video_stream['height'] if video_stream else None,
-            'fps': eval(video_stream['r_frame_rate']) if video_stream else None,
+            'fps': float(Fraction(video_stream['r_frame_rate'])) if video_stream else None,
             'codec': video_stream['codec_name'] if video_stream else None
         }
     

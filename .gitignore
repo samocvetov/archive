@@ -1,77 +1,52 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
+```
+# Dependencies
+node_modules/
 
-# Virtual environments
-venv/
-env/
-ENV/
-.venv
+# Logs and temp files
+*.log
+*.tmp
 
-# IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.DS_Store
-
-# Environment variables
+# Environment
 .env
 .env.local
-.env.*.local
+.env.*
 
-# Database
-*.db
-*.sqlite
-*.sqlite3
+# Editors
+.vscode/
+.idea/
 
-# Uploads and data
-data/
-uploads/
-static/uploads/
-static/fragments/
-static/thumbnails/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env
+.env.local
+.env.*
+.python-version
+pip-log.txt
+pip-delete-this-directory.txt
 
-# Logs
-*.log
-logs/
-
-# Test coverage
-.coverage
-htmlcov/
-.pytest_cache
-.tox/
-
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Build files
-dist/
+# Build and distribution artifacts
 build/
-*.tsbuildinfo
+dist/
+*.egg
+*.egg-info/
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
 
-# Misc
+# OS generated files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
+```

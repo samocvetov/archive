@@ -11,6 +11,7 @@ from pathlib import Path
 import uuid
 import logging
 import traceback
+import asyncio
 
 logging.basicConfig(level=logging.DEBUG)
 logger = logging.getLogger(__name__)
@@ -101,8 +102,8 @@ async def upload_video(
         logger.debug("Thumbnail generated successfully")
     except Exception as e:
         logger.error(f"Thumbnail generation error: {str(e)}")
-        # Don't fail if thumbnail generation fails
-        pass
+        # Don't fail if thumbnail generation fails, but log it
+        logger.warning(f"Video {video.id} uploaded without thumbnail due to: {str(e)}")
     
     # Конвертируем AVI в MP4 для лучшей совместимости с браузерами
     if file.filename.lower().endswith('.avi'):
